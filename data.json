@@ -434,6 +434,13 @@
         "time": "10a",
         "type": "vendor"
       }
+    ],
+    "2026-12-07": [
+      {
+        "name": "Marked down some poinsetties/cactus that dropped. Marked down some dry roping.",
+        "time": "9a",
+        "type": "misc"
+      }
     ]
   },
   "todoData": {
