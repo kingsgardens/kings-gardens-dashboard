@@ -451,9 +451,9 @@
     ],
     "2026-12-30": [
       {
-        "name": "🪧 Marquee: Closed for winter break! See you soon!",
-        "time": "",
-        "type": "misc"
+        "name": "Closed for winter break! See you soon!",
+        "time": "10a",
+        "type": "vendor"
       }
     ]
   },
