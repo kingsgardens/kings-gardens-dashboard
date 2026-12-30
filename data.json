@@ -448,6 +448,13 @@
         "time": "11a",
         "type": "vendor"
       }
+    ],
+    "2026-12-30": [
+      {
+        "name": "🪧 Marquee: Closed for winter break! See you soon!",
+        "time": "",
+        "type": "misc"
+      }
     ]
   },
   "todoData": {
@@ -702,9 +709,13 @@
       {
         "text": "Christmas is here Our Market is in full swing",
         "date": "2026-11-23"
+      },
+      {
+        "text": "Closed for winter break! See you soon!",
+        "date": "2026-12-30"
       }
     ],
-    "lastChanged": "2026-11-23",
-    "dismissed": "2026-12-22"
+    "lastChanged": "2026-12-30",
+    "dismissed": null
   }
 }
