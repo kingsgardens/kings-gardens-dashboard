@@ -538,7 +538,7 @@
     "2026-12": [
       {
         "text": "Change all batteries - back door, gate, temp sensors, etc.",
-        "done": false
+        "done": true
       }
     ]
   },
